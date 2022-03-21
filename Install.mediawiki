@@ -1,0 +1,5 @@
+==Windows==
+<div align="center"><b>[https://github.com/Tyler887/cowserve/releases/latest/download/cowserve.exe DOWNLOAD COWSERVE.EXE]</b></div>
+
+==Other systems==
+<div align="center"><b>[https://github.com/Tyler887/cowserve/releases/latest/download/cowserve.py DOWNLOAD COWSERVE.PY]</b></div>
