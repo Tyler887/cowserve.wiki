@@ -6,6 +6,8 @@
 
 <div align="center"><b>[https://github.com/Tyler887/cowserve/releases/latest/download/cowserve.py DOWNLOAD COWSERVE.PY]</b></div>
 
+Note: This Python script also works on Windows.
+
 ==Developers==
 
 The unstable version of Cowserve can be downloaded by using Git: <code>git clone https://github.com/Tyler887/cowserve</code>
