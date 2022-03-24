@@ -8,6 +8,8 @@
 
 Note: This Python script also works on Windows.
 
+To make the <code>cowserve</code> command work on Bash, see [[cowserve command on Bash]].
+
 ==Developers==
 
 The unstable version of Cowserve can be downloaded by using Git: <code>git clone https://github.com/Tyler887/cowserve</code>
