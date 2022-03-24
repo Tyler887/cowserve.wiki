@@ -1,5 +1,13 @@
 ==Windows==
+
 <div align="center"><b>[https://github.com/Tyler887/cowserve/releases/latest/download/cowserve.exe DOWNLOAD COWSERVE.EXE]</b></div>
 
 ==Other systems==
+
 <div align="center"><b>[https://github.com/Tyler887/cowserve/releases/latest/download/cowserve.py DOWNLOAD COWSERVE.PY]</b></div>
+
+==Developers==
+
+The unstable version of Cowserve can be downloaded by using Git: <code>git clone https://github.com/Tyler887/cowserve</code>
+
+If a developer makes a change to Cowserve, run: <code>git pull</code>
