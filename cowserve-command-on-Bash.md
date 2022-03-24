@@ -1,4 +1,4 @@
-You may be bored having to look for `cowserve.py` because you don't really know the location of it. To force Bash to identify `cowserve` as an alias to the Python 3 script (`cowserve.py`), add the following to your Bash init script (which can be modified just by running `nano ~/.bashrc`):
+You may be bored having to look for `cowserve.py` because you don't really know the location of it. To force Bash to identify `cowserve` as an alias to the Python 3 script (`cowserve.py`), add the following to your Bash init script (which can be modified just by running editor ~/.bashrc` which is mapped to your preferred TUI/GUI editor):
 ```bash
 alias cowserve="python3 <Cowserve directory>/cowserve.py"
 ```
