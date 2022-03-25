@@ -1,0 +1,5 @@
+==Index==
+*[[Home]]
+*[[cowserve command on Bash|Command on Bash]]
+*'''[[Install]]'''
+*[[FAQ|Frequently asked questions]]
