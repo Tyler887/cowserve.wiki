@@ -16,7 +16,6 @@ Don't simply run it in Bash, else it will only apply to your current Bash sessio
 
 To restart your current Bash session, run:
 ```bash
-clear
-bash
+clear & bash
 exit
 ```
