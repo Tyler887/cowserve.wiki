@@ -6,8 +6,6 @@ Cowserve is a web server project itself. This repo is for issue tracking, develo
 Yes.
 # Can I get Cowserve on Android?
 Yes, using [termux](https://github.com/termux/termux-app).
-# Is it legal to use Cowserve with Tor? (e.g. onion servers with Cowserve)
-Yes - sort of. You should do this at your own risk, as you'll end up creating an **onion service**.
 # Can I copy the code?
 This project is licensed under the [MIT License](https://github.com/Tyler887/cowserve/blob/main/LICENSE).
 
