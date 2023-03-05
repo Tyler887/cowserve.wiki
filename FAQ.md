@@ -1,4 +1,4 @@
-# What's the name "Cowserve"?
+# Where did the project's name come from?
 It's a play on the name of the cow saying program, Cowsay.
 # Why is the project itself called "Project Cowserve"?
 Cowserve is a web server project itself. This repo is for issue tracking, development, and all of Cowserve's code.
